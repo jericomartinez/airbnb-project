@@ -25,5 +25,5 @@ This project focuses on evaluating and comparing different machine learning mode
 - numpy  
 - matplotlib / seaborn  
 - shap  
-Mohith Baskaran  
+Jerico Martinez
 University of British Columbia
